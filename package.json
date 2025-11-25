@@ -1,0 +1,39 @@
+{
+  "name": "tailwind-quick-search",
+  "title": "Tailwind CSS Quick Search",
+  "description": "快速搜索 Tailwind CSS 类名和属性，无需打开浏览器",
+  "icon": "icon.png",
+  "author": "mac",
+  "license": "MIT",
+  "version": "1.0.0",
+  "commands": [
+    {
+      "name": "search",
+      "title": "Search Tailwind Classes",
+      "subtitle": "Tailwind CSS",
+      "description": "搜索 Tailwind CSS 类名，例如：margin, mr-2, flex 等",
+      "mode": "view"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.87.0",
+    "@raycast/utils": "^1.19.0"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^1.0.11",
+    "@types/node": "~20.10.0",
+    "@types/react": "^18.3.12",
+    "eslint": "^8.57.1",
+    "prettier": "^3.2.5",
+    "react": "^18.3.1",
+    "typescript": "^5.6.3"
+  },
+  "scripts": {
+    "build": "ray build --skip-types -e dist -o dist",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint",
+    "prepublishOnly": "echo \"\\n\\nIt seems like you are trying to publish the Raycast extension to npm.\\n\\nIf you did intend to publish it to npm, remove the \\`prepublishOnly\\` script and rerun \\`npm publish\\` again.\\nIf you wanted to publish it to the Raycast Store instead, use \\`npm run publish\\` instead.\\n\\n\" && exit 1",
+    "publish": "npx @raycast/api@latest publish"
+  }
+}
